@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "1eb8066c8ff357f7",
+        "id": "928e4fa7d4591de7",
         "type": "tabs",
         "children": [
           {
-            "id": "3a0755d8218783f8",
+            "id": "aa08caf78867a79a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "欢迎.md",
+                "file": "02-动机与目标/习得性无助.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "欢迎"
+              "title": "习得性无助"
             }
           }
         ]
@@ -33,6 +33,7 @@
       {
         "id": "1afdfc45777dc604",
         "type": "tabs",
+        "dimension": 60.34883720930233,
         "children": [
           {
             "id": "bb2d2a9e2cb3f6c7",
@@ -73,12 +74,54 @@
               "icon": "lucide-bookmark",
               "title": "书签"
             }
+          },
+          {
+            "id": "f20348ed2f9f71f4",
+            "type": "leaf",
+            "state": {
+              "type": "recent-files",
+              "state": {},
+              "icon": "clock",
+              "title": "Recent Files"
+            }
+          },
+          {
+            "id": "e3d3c390ec8d836e",
+            "type": "leaf",
+            "state": {
+              "type": "mk-path-view",
+              "state": {},
+              "icon": "layout-grid",
+              "title": "Navigator"
+            }
+          }
+        ]
+      },
+      {
+        "id": "440f9fe2ec9996ff",
+        "type": "tabs",
+        "dimension": 39.651162790697676,
+        "children": [
+          {
+            "id": "209db102039a1d6d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "02-动机与目标/习得性无助.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "习得性无助 的大纲"
+            }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "right": {
     "id": "e79d08c1a179a1d9",
@@ -94,7 +137,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "欢迎.md",
+                "file": "02-动机与目标/习得性无助.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +147,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "欢迎 的反向链接列表"
+              "title": "习得性无助 的反向链接列表"
             }
           },
           {
@@ -151,26 +194,37 @@
             }
           },
           {
-            "id": "209db102039a1d6d",
+            "id": "597fac091e92baa5",
             "type": "leaf",
             "state": {
-              "type": "outline",
-              "state": {
-                "file": "欢迎.md",
-                "followCursor": false,
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-list",
-              "title": "欢迎 的大纲"
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          }
+        ],
+        "currentTab": 4
+      },
+      {
+        "id": "18b0a4a4160339e3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "988efd8e6cb50e9c",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
             }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 252.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -180,12 +234,38 @@
       "daily-notes:打开/创建今天的日记": false,
       "templates:插入模板": false,
       "command-palette:打开命令面板": false,
-      "bases:新建数据库": false
+      "bases:新建数据库": false,
+      "obsidian-excalidraw-plugin:新建绘图文件": false,
+      "obsidian-gantt-calendar:甘特日历": false,
+      "obsidian-git:Open Git source control": false,
+      "obsidian-kanban:创建新看板": false,
+      "templater-obsidian:Templater": false,
+      "pomodoro-timer:Toggle timer panel": false
     }
   },
-  "active": "3a0755d8218783f8",
+  "active": "aa08caf78867a79a",
   "lastOpenFiles": [
-    "README.md",
-    "欢迎.md"
+    "02-动机与目标/动机与目标心理学.md",
+    "02-动机与目标/习得性无助.md",
+    "01-学习与认知/学习与认知心理学.md",
+    "02-动机与目标/习得性无助/md",
+    "02-动机与目标/习得性无助",
+    "心理学知识库.md",
+    "欢迎.md",
+    "日志/2026-05-14.md",
+    "日志",
+    "模板/每日学习笔记.md",
+    "模板",
+    "06-社会与关系/社会与关系心理学.md",
+    "06-社会与关系",
+    "05-情绪与压力/情绪与压力管理.md",
+    "05-情绪与压力",
+    "04-积极心理学/积极心理学.md",
+    "04-积极心理学",
+    "03-发展与职业/发展与职业心理学.md",
+    "03-发展与职业",
+    "02-动机与目标",
+    "01-学习与认知",
+    "README.md"
   ]
 }

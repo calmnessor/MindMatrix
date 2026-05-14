@@ -1,1 +1,9 @@
-{}
+{
+  "cssTheme": "Cupertino",
+  "interfaceFontFamily": "LXGW",
+  "textFontFamily": "LX",
+  "monospaceFontFamily": "LXGW",
+  "enabledCssSnippets": [
+    "lxgw-wenkai"
+  ]
+}
