@@ -1070,7 +1070,7 @@
     "expandedKeys": []
   },
   "02-动机与目标/习得性无助.md": {
-    "scroll": 0,
+    "scroll": 21.953312092276935,
     "cursor": {
       "from": {
         "line": 1,
@@ -1084,6 +1084,20 @@
     "expandedKeys": []
   },
   "02-动机与目标/动机与目标心理学.md": {
+    "scroll": 26.117219036813676,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "02-动机与目标/未命名.md": {
     "scroll": 0,
     "cursor": {
       "from": {
@@ -1092,6 +1106,34 @@
       },
       "to": {
         "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "02-动机与目标/意图-行动鸿沟（Intention-Action Gap）.md": {
+    "scroll": 10.647721333548988,
+    "cursor": {
+      "from": {
+        "line": 73,
+        "ch": 0
+      },
+      "to": {
+        "line": 73,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "日志/2026-05-14.md": {
+    "scroll": 34.64613404351446,
+    "cursor": {
+      "from": {
+        "line": 5,
+        "ch": 0
+      },
+      "to": {
+        "line": 5,
         "ch": 0
       }
     },

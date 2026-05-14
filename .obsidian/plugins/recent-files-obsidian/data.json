@@ -1,6 +1,14 @@
 {
   "recentFiles": [
     {
+      "basename": "意图-行动鸿沟（Intention-Action Gap）",
+      "path": "02-动机与目标/意图-行动鸿沟（Intention-Action Gap）.md"
+    },
+    {
+      "basename": "2026-05-14",
+      "path": "日志/2026-05-14.md"
+    },
+    {
       "basename": "习得性无助",
       "path": "02-动机与目标/习得性无助.md"
     },
@@ -191,14 +199,6 @@
     {
       "basename": "3D场景语义嵌入总结",
       "path": "3D affordacne/3D场景语义嵌入总结.md"
-    },
-    {
-      "basename": "Dr.Splat运行",
-      "path": "3D affordacne/Dr.Splat运行.md"
-    },
-    {
-      "basename": "2026-02-28 周六",
-      "path": "1.日记文件/2026-02-28 周六.md"
     }
   ],
   "omittedPaths": [],
