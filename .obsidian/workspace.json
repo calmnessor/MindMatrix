@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02-动机与目标/意图-行动鸿沟（Intention-Action Gap）.md",
+                "file": "01-学习与认知/频繁记录自己.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "意图-行动鸿沟（Intention-Action Gap）"
+              "title": "频繁记录自己"
             }
           }
         ]
@@ -86,7 +86,7 @@
             }
           },
           {
-            "id": "e3d3c390ec8d836e",
+            "id": "4c5bc28a1782e70a",
             "type": "leaf",
             "state": {
               "type": "mk-path-view",
@@ -95,7 +95,8 @@
               "title": "Navigator"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       },
       {
         "id": "440f9fe2ec9996ff",
@@ -108,13 +109,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "02-动机与目标/意图-行动鸿沟（Intention-Action Gap）.md",
+                "file": "01-学习与认知/频繁记录自己.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "意图-行动鸿沟（Intention-Action Gap） 的大纲"
+              "title": "频繁记录自己 的大纲"
             }
           }
         ]
@@ -245,11 +246,14 @@
   },
   "active": "aa08caf78867a79a",
   "lastOpenFiles": [
-    "日志/2026-05-14.md",
+    "04-积极心理学/积极心理学.md",
+    "01-学习与认知/频繁记录自己.md",
+    "04-积极心理学/Untitled.md",
+    "01-学习与认知/学习与认知心理学.md",
     "02-动机与目标/意图-行动鸿沟（Intention-Action Gap）.md",
+    "日志/2026-05-14.md",
     "02-动机与目标/习得性无助.md",
     "02-动机与目标/动机与目标心理学.md",
-    "01-学习与认知/学习与认知心理学.md",
     "02-动机与目标/习得性无助/md",
     "02-动机与目标/习得性无助",
     "心理学知识库.md",
@@ -261,7 +265,6 @@
     "06-社会与关系",
     "05-情绪与压力/情绪与压力管理.md",
     "05-情绪与压力",
-    "04-积极心理学/积极心理学.md",
     "04-积极心理学",
     "03-发展与职业/发展与职业心理学.md",
     "03-发展与职业",

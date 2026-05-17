@@ -1,6 +1,18 @@
 {
   "recentFiles": [
     {
+      "basename": "频繁记录自己",
+      "path": "01-学习与认知/频繁记录自己.md"
+    },
+    {
+      "basename": "积极心理学",
+      "path": "04-积极心理学/积极心理学.md"
+    },
+    {
+      "basename": "学习与认知心理学",
+      "path": "01-学习与认知/学习与认知心理学.md"
+    },
+    {
       "basename": "意图-行动鸿沟（Intention-Action Gap）",
       "path": "02-动机与目标/意图-行动鸿沟（Intention-Action Gap）.md"
     },
@@ -15,10 +27,6 @@
     {
       "basename": "动机与目标心理学",
       "path": "02-动机与目标/动机与目标心理学.md"
-    },
-    {
-      "basename": "学习与认知心理学",
-      "path": "01-学习与认知/学习与认知心理学.md"
     },
     {
       "basename": "心理学知识库",
@@ -191,14 +199,6 @@
     {
       "basename": "Grounding 3D Object Affordance",
       "path": "论文/Grounding 3D Object Affordance.md"
-    },
-    {
-      "basename": "GaussianGrasper",
-      "path": "论文/GaussianGrasper.md"
-    },
-    {
-      "basename": "3D场景语义嵌入总结",
-      "path": "3D affordacne/3D场景语义嵌入总结.md"
     }
   ],
   "omittedPaths": [],
